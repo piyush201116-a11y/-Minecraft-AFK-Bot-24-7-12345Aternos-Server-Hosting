@@ -20,7 +20,7 @@ const CONFIG_PATH = fs.existsSync(HF_DATA_DIR)
 console.log(`[CONFIG] 📂 Config path: ${CONFIG_PATH}`);
 
 const DEFAULT_CONFIG = {
-  host: 'play.example.com',
+  host: 'elitessmp.falix.gg',
   port: 25565,
   username: 'BotTreoServer',
   version: '1.21.1',
